@@ -1,0 +1,59 @@
+# ==========================
+# Common Gitignore (Backend + Frontend)
+# ==========================
+
+# --- Node / Next.js (frontend) ---
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Coverage / Testing
+coverage/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Vercel / Deployment
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Misc
+.DS_Store
+*.pem
+
+
+# --- Python / FastAPI (backend) ---
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (optional: keep raw dataset, ignore splits/models if large)
+backend/data/*.csv
+backend/data/feedback.json
+backend/splits/
+backend/models/*.pkl
+
+# IDE / Editor
+.vscode/
+.idea/
